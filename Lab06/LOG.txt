@@ -1,0 +1,2 @@
+Date	Email	Password	Name	Phone Number	Company	Class Year	Knowledge of Christ	Heard from	Would you rather	Type	Options
+2025-09-09	grace@gmail.com	$2y$10$EXhdZS4BKMQzmJupIFNCtusTM2bwHAE7cp/kHnDFMav6Kxo18BrDC	grace	a	s	s	s	ECA_Fair	Climb the tallest mountain	class	R

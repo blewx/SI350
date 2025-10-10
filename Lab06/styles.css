@@ -1,0 +1,54 @@
+body {
+  color: grey;
+}
+h1, h2 {
+  border-bottom: 1px solid black;
+}
+p {
+  color: maroon;
+}
+
+div.light {
+    color:beige;
+    background-color: slategray;
+    margin-top: auto;
+    padding-right: 20px;
+    text-align: center;
+    border: 1px;
+    font-size: medium;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 100;
+    
+}
+
+p.floating{
+    float: left;
+}
+
+span.link{
+    font-size: medium;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 100;
+    color:rgb(252, 97, 7);
+}
+
+header.navbar {
+    position: fixed;
+    display: flex;
+    gap: 1em;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: slategray;
+    color:beige;
+    font-size: large;
+    font-weight: 200;
+}
+
+.no-link-style {
+    color: inherit;
+    text-decoration: none;  
+    cursor: default;
+    background-color: rgb(255, 159, 104);
+    font-weight: 200;
+}

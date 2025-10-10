@@ -1,0 +1,5 @@
+Date	Email	Password	Name	Phone Number	Company	Class Year	Knowledge of Christ	Heard from	Would you rather	Type	Options
+2025-09-02	kaj@gmail.com	aS3`	Kad	3737377373	12	121	aksjkjfb&&&&asd&&a&&ss	ECA_Fair	Climb the tallest mountain	class	JCT,B
+2025-09-02	kaj@gmail.com	aS3`	Billy Jean	3737377373	12	121	aksjkjfb&&&&asd&&a&&ss	ECA_Fair	Climb the tallest mountain	class	JCT,B
+2025-09-02	kaj@gmail.com	aS3`	Bob	3737377373	12	121	Hi &&ss	ECA_Fair	Climb the tallest mountain	class	JCT,B
+2025-09-02	m@usna.edu	aS12	Brendan	2347743773	12	1292	asdas&&&&	ECA_Fair	Climb the tallest mountain	class	R,JCT,C,B
